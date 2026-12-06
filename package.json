@@ -1,0 +1,21 @@
+{
+  "name": "bottleneck-finder",
+  "version": "1.0.0",
+  "description": "Aplikasi untuk menganalisis dan menyimpan riwayat titik macet dalam daftar tugas.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "keywords": [
+    "bottleneck",
+    "task-analysis"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

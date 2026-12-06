@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta name="description" content="Temukan hambatan utama dan susun urutan kerja proyekmu.">
+    <title>Bottleneck Finder</title>
+    <link rel="stylesheet" href="/css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Bottleneck Finder - beranda">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>Bottleneck Finder</span>
+      </a>
+      <span class="header-note">Temukan langkah berikutnya</span>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro">
+        <p class="eyebrow">PERENCANAAN PROYEK YANG LEBIH JELAS</p>
+        <h1>Di mana proyekmu <span>tersendat?</span></h1>
+        <p class="intro-copy">Masukkan tugas, ukur dampak hambatan dan friksinya, lalu dapatkan urutan kerja yang lebih terarah.</p>
+      </section>
+
+      <div class="workspace-grid">
+        <section class="panel input-panel" aria-labelledby="form-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">ANALISIS BARU</p>
+              <h2 id="form-title">Daftar tugas</h2>
+            </div>
+            <span class="count-pill" id="task-count">2 / 8 tugas</span>
+          </div>
+
+          <p class="section-hint">Tambahkan 2–8 tugas. Nilai 1 berarti rendah dan 3 berarti tinggi.</p>
+          <form id="analysis-form">
+            <div id="task-list" class="task-list"></div>
+            <div class="form-actions">
+              <button class="button button-secondary" id="add-task" type="button">＋ Tambah tugas</button>
+              <button class="button button-quiet" id="fill-example" type="button">Isi Contoh Kasus</button>
+            </div>
+            <button class="button button-primary analyze-button" id="analyze-button" type="submit">
+              Analisis hambatan <span aria-hidden="true">→</span>
+            </button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="panel results-panel" aria-labelledby="results-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">HASIL ANALISIS</p>
+              <h2 id="results-title">Urutan yang disarankan</h2>
+            </div>
+          </div>
+          <div id="results" class="results-empty" aria-live="polite">
+            <div class="empty-icon" aria-hidden="true">↗</div>
+            <h3>Hasilmu akan muncul di sini</h3>
+            <p>Isi daftar tugas dan pilih <strong>Analisis hambatan</strong> untuk melihat prioritas.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel history-panel" aria-labelledby="history-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">TERSIMPAN DI SERVER</p>
+            <h2 id="history-title">Riwayat analisis</h2>
+          </div>
+          <button class="button button-quiet refresh-button" id="refresh-history" type="button">Muat ulang</button>
+        </div>
+        <div id="history-list" class="history-list" aria-live="polite">
+          <p class="muted">Memuat riwayat…</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">Bottleneck Finder <span aria-hidden="true">·</span> Fokus pada hambatan, bukan sekadar kesibukan.</footer>
+    <script>
+      window.BOTTLENECK_API_URL = window.BOTTLENECK_API_URL || "";
+    </script>
+    <script src="/js/app.js" defer></script>
+  </body>
+</html>
